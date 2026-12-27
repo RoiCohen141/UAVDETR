@@ -1,0 +1,3 @@
+held-out sequences requested (19): BB1_00 BB2P_01 BB2P_03 BB2_04 BB2_07 B_03 B_05 CF_02 CF_03 C_11 C_15 L_01 L_04 Landing_00 TF_00 TF_02 T_09 T_16 Takeoff_00
+available and used (19): BB1_00 BB2P_01 BB2P_03 BB2_04 BB2_07 B_03 B_05 CF_02 CF_03 C_11 C_15 L_01 L_04 Landing_00 TF_00 TF_02 T_09 T_16 Takeoff_00
+missing (0): 

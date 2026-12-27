@@ -1,0 +1,13 @@
+{
+ "weights": "F:\\seminar\\runs_backup_resume\\best.pt",
+ "split": "test",
+ "imgsz": 640,
+ "batch": 16,
+ "ckpt_epoch_field": -1,
+ "P": 0.9725031303108661,
+ "R": 0.9243401759530792,
+ "mAP50": 0.9493150900028904,
+ "mAP50_95": 0.6890480544938878,
+ "seconds": 81.2,
+ "finished": "2026-12-12 23:35:04"
+}
