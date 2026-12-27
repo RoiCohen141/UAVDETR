@@ -82,4 +82,4 @@ Uploading to Codabench is done by hand.
 - DUT test set evaluation: `seminar/results/dut_test_eval.md`; without duplicate images: `seminar/results/dut_test_dedup/eval_dedup.json`
 - Tracker with perfect detections (ground-truth boxes): `seminar/results/gt_as_dets/RESULTS.md`
 - ReID on the held-out sequences: `seminar/results/reid_heldout/RESULTS.md`
-- UAV-DETR on LTS-P: added after the test run
+- UAV-DETR on LTS-P: `seminar/results/ltsp_uavdetr/RESULTS.md`; `PREDICTION.md` next to it was written before training

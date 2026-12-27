@@ -32,6 +32,7 @@ def main():
     ap.add_argument('--conf', type=float, default=0.05)
     ap.add_argument('--batch', type=int, default=16)
     ap.add_argument('--every', type=int, default=1, help='only every Nth frame (check_preproc.py); frame numbers stay the original ones')
+    ap.add_argument('--half', action='store_true', help='fp16; crashes on trained checkpoints (wavelet filters stay fp32), so the default is fp32 = training/val')
     a = ap.parse_args()
 
     out_dir = Path(a.out_dir)
@@ -53,7 +54,7 @@ def main():
             imgs = [f.result() for f in cur]
             assert all(i is not None for i in imgs), (seq, b)
             with torch.no_grad():
-                res = model.predict(imgs, imgsz=a.imgsz, conf=a.conf, device='0', half=True, verbose=False)
+                res = model.predict(imgs, imgsz=a.imgsz, conf=a.conf, device='0', half=a.half, verbose=False)
             assert len(res) == len(imgs)
             for k, r in enumerate(res):
                 if r.boxes is None or len(r.boxes) == 0:
